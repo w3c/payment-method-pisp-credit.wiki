@@ -1,4 +1,3 @@
-Welcome to the payment-method-pisp-credit wiki!
 
 == Business flow as described by the STET API documentation ( French banking community == 
 
