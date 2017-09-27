@@ -15,5 +15,5 @@ Afterwards
 -	The PSU chooses which of its accounts shall be used by the ASPSP for the future Credit Transfer.
 -	The ASPSP redirects the PSU to the PISP through the call-back URLs provided by the latter.
 
-
+[Diagram of business flows](https://github.com/w3c/payment-method-pisp-credit/blob/gh-pages/452.png)
 
