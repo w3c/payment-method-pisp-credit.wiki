@@ -16,4 +16,5 @@ Afterwards
 -	The ASPSP redirects the PSU to the PISP through the call-back URLs provided by the latter.
 
 [Diagram of business flows](https://github.com/w3c/payment-method-pisp-credit/blob/gh-pages/452.png)
+![Diagram of STET Business flows](https://github.com/w3c/payment-method-pisp-credit/blob/gh-pages/452.png)
 
