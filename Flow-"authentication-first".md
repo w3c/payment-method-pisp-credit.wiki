@@ -7,3 +7,5 @@
 
 The main advantage of this type of flows is that the user performs the authentication process during the payment and answsers directly to the merchant. Then the PISP initiates the payment outside of the relationship merchant-buyer.
 
+However, the App of Alice should know how to connect to the authentication API of her bank.
+
