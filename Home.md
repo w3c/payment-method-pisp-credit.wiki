@@ -7,4 +7,6 @@ In this wiki, we try to explore different flows with the same context : a PISP c
 * [Authentication First](https://github.com/w3c/payment-method-pisp-credit/wiki/Flow-%22authentication-first%22): the payer is doing the authentication at his bank then the PISP could initiate the credit transfer using a token provided during the authentication
 * [PISP provides App](https://github.com/w3c/payment-method-pisp-credit/wiki/Flow-%22PISP-provides-its-App%22): the payment App is provided by the PISP in order to get a smarter link between merchant, buyer, bank trough the PISP 
 
-all thos flows are subject to comments and modifications.
+all those flows are subject to comments and modifications.
+
+Read the draft [PISP Credit Transfer Payment](https://w3c.github.io/payment-method-pisp-credit/).
