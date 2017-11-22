@@ -1,4 +1,4 @@
-Welcome to the payment-method-pisp-credit wiki!
+**STATUS**: We have moved work on this specification to [payment-method-credit-transfer](https://github.com/w3c/payment-method-credit-transfer/issues).
 
 In this wiki, we try to explore different flows with the same context : a PISP could provide trust between the merchant and the bank of the buyer.
 
